@@ -1,2 +1,1 @@
-# psychic-guide
-Psychic guidance 🔮
+Fulcrum
